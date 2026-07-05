@@ -2,8 +2,6 @@
 
 `opusLike` is a portable prompt/skill profile for making different AI agents behave more like a restrained, search-first, Opus-style assistant.
 
-It is based on observed Claude Opus 4.8-style system-prompt patterns, but it does not copy leaked prompt text verbatim and does not claim to reproduce the original model's hidden capabilities.
-
 ## Goal
 
 Use `SKILL.md` to steer models toward:
@@ -18,8 +16,6 @@ Use `SKILL.md` to steer models toward:
 - copyright-aware sourcing
 - wellness and child-safety boundaries
 - evenhanded correction without defensiveness
-
-This improves behavioral similarity only. It cannot transfer the original model's weights, private tools, internal classifiers, or actual reasoning capability.
 
 ## Install
 
@@ -67,7 +63,3 @@ Use the opusLike profile below as the operating style for this conversation.
 
 - `SKILL.md` - the portable behavior profile
 - `README.md` - usage notes
-
-## Notes
-
-This repository intentionally keeps only the portable prompt profile and documentation. Product-specific metadata files are omitted so the repo stays model-agnostic.
